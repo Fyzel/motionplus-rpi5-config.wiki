@@ -56,9 +56,9 @@ movie_filename <ROOM_CAMERA_TEXT>_%t-%v-%Y%m%d%H%M%S
 # Sample Configuration Files
 Samples for a bedroom, livingroom, and office camera configuration are given below as worked examples.
 
-- [Bedroom example](./examples/camera-example-bedroom.conf)
-- [Livingroom example](./examples/camera-example-livingroom.conf)
-- [Office example](./examples/camera-example-office.conf)
+- [Bedroom example](https://github.com/Fyzel/motionplus-rpi5-config/blob/main/docs/examples/camera-example-bedroom.conf)
+- [Livingroom example](https://github.com/Fyzel/motionplus-rpi5-config/blob/main/docs/examples/camera-example-livingroom.conf)
+- [Office example](https://github.com/Fyzel/motionplus-rpi5-config/blob/main/docs/examples/camera-example-office.conf)
 
 
 Next Step: [Determine Audio Hardware Information and Configure (optional)](Determine-Audio-Hardware-Information-and-Configure)
