@@ -59,4 +59,4 @@ make
 sudo make install
 ```
 
-Next Step: [Configure MotionPlus](./motionplus-config.md)
+Next Step: [Configure MotionPlus](Configure-MotionPlus)
