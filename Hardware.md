@@ -15,4 +15,4 @@ The following is the hardware configuration used with these instructions.
   - [Installation instructions](https://datasheets.raspberrypi.com/cooling/raspberry-pi-active-cooler-product-brief.pdf)
 - [Camera Cable for Raspberry Pi 5](https://www.pishop.ca/product/camera-cable-for-raspberry-pi-5/)
 
-Next Step: [Install MotionPlus](Configure-MotionPlus-Environment-and-Install-MotionPlus-from-GitHub-Source)
+Next Step: [Configure MotionPlus Environment and Install MotionPlus from GitHub Source](Configure-MotionPlus-Environment-and-Install-MotionPlus-from-GitHub-Source)
