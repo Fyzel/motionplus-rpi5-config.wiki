@@ -1,4 +1,3 @@
-## Hardware
 The following is the hardware configuration used with these instructions.
 
 - [Raspberry Pi 5 8 GB](https://www.pishop.ca/product/raspberry-pi-5-8gb/)
