@@ -61,4 +61,4 @@ Samples for a bedroom, livingroom, and office camera configuration are given bel
 - [Office example](./examples/camera-example-office.conf)
 
 
-Next Step: [Configure audio (optional)](./motionplus-audio-config.md)
+Next Step: [Determine Audio Hardware Information and Configure (optional)](Determine-Audio-Hardware-Information-and-Configure)
