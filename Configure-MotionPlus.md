@@ -148,4 +148,4 @@ sound /etc/motionplus/sound.conf
 ; config_dir /usr/local/etc/motionplus/conf.d
 ```
 
-Next Step: [Configure Camera](./motionplus-camera-config.md)
+Next Step: [Configure Camera](Configure-Camera)
