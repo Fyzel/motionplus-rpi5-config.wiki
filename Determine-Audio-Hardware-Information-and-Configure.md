@@ -72,4 +72,4 @@ snd_window hamming
 snd_show on
 ```
 
-Next Step: [Test MotionPlus Configuration](./motionplus-test.md)
+Next Step: [Testing MotionPlus](Testing-MotionPlus)
