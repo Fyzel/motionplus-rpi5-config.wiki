@@ -103,4 +103,5 @@ sudo systemctl start motionplus.service
 ```bash
 sudo systemctl stop motionplus.service
 ```
-Next Step: [Configure Automated File Cleanup (optional)](./auto-file-cleanup.md)
+
+Next Step: [Configure Automated File Cleanup (optional)](Automated-File-Cleanup)
