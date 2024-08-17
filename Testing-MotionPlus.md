@@ -20,4 +20,4 @@ The video will stream after successfully authenticating.
 
 Terminate the motionplus service using `cttl-c`
 
-Next Step: [Configure MotionPlus as a System Service](./motionplus-service.md)
+Next Step: [Configure MotionPlus as a System Service](Configure-MotionPlus-as-a-System-Service)
