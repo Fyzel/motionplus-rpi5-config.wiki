@@ -1,7 +1,7 @@
 A step-by-step process to configure MotionPlus on Raspberry Pi 5.
 
 1. [Hardware Used](Hardware)
-2. [Secure mariadb and Configure](Secure-mariadb-and-Configure)
+2. [Secure mariadb and Configure](Secure-mariadb-and-Configure-(optional))
 3. [Configure MotionPlus Environment and Install MotionPlus from GitHub Source](Configure-MotionPlus-Environment-and-Install-MotionPlus-from-GitHub-Source)
 4. [Configure MotionPlus](Configure-MotionPlus)
 5. [Configure Camera](Configure-Camera)
