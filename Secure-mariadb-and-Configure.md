@@ -84,4 +84,4 @@ Review the runtime log.
 sudo tail -f /var/log/motionplus/motionplus.log
 ```
 
-Next Step: [Install MotionPlus](./install-motionplus.md)
+Next Step: [Configure MotionPlus Environment and Install MotionPlus from GitHub Source](Configure-MotionPlus-Environment-and-Install-MotionPlus-from-GitHub-Source)
