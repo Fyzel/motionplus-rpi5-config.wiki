@@ -1,5 +1,7 @@
 # Secure mariadb and Configure (optional)
 
+## Harden mariadb
+
 Harden the mariadb instance by running 
 ```bash
 sudo mysql_secure_installation
@@ -29,6 +31,8 @@ Restart mariadb
 ```bash
 sudo service mariadb stop && sudo service mariadb start
 ```
+
+## Create motionplus database
 
 Create a new database for motionplus
 
@@ -70,7 +74,7 @@ SHOW GRANTS FOR 'motionplus'@localhost;
 
 When motionplus starts and connects to the database, it will create the `motionplus` table in the `motionplus` database.
 
-# Step 6 - Test the configuration
+## Test the configuration
 
 Run `motionplus` from the command line and check the logs.
 
@@ -83,5 +87,6 @@ Review the runtime log.
 ```bash
 sudo tail -f /var/log/motionplus/motionplus.log
 ```
+
 
 Next Step: [Configure MotionPlus Environment and Install MotionPlus from GitHub Source](Configure-MotionPlus-Environment-and-Install-MotionPlus-from-GitHub-Source)
