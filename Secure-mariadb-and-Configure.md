@@ -1,4 +1,4 @@
-# Secure mariadb and Configure
+# Secure mariadb and Configure (optional)
 
 Harden the mariadb instance by running 
 ```bash
